@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pocket Planet Revival</string>
+    <string name="title_activity_main">Pocket Planet Revival</string>
+    <string name="package_name">com.pocketplanet.revival</string>
+    <string name="custom_url_scheme">com.pocketplanet.revival</string>
+</resources>
